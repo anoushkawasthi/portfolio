@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0A0F1A"/>
+  <circle cx="400" cy="190" r="50" fill="none" stroke="#A855F7" stroke-width="2"/>
+  <circle cx="260" cy="260" r="32" fill="none" stroke="#C084FC" stroke-width="1.5"/>
+  <circle cx="540" cy="260" r="32" fill="none" stroke="#C084FC" stroke-width="1.5"/>
+  <circle cx="330" cy="150" r="24" fill="none" stroke="#7C3AED" stroke-width="1.5"/>
+  <circle cx="470" cy="150" r="24" fill="none" stroke="#7C3AED" stroke-width="1.5"/>
+  <line x1="370" y1="210" x2="290" y2="245" stroke="#A855F7" stroke-width="1"/>
+  <line x1="430" y1="210" x2="510" y2="245" stroke="#A855F7" stroke-width="1"/>
+  <line x1="380" y1="165" x2="350" y2="170" stroke="#7C3AED" stroke-width="1"/>
+  <line x1="420" y1="165" x2="450" y2="170" stroke="#7C3AED" stroke-width="1"/>
+  <text x="400" y="400" text-anchor="middle" fill="#E9D5FF" font-family="monospace" font-size="28">Konta</text>
+</svg>

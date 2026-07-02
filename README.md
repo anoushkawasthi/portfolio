@@ -1,36 +1,159 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Anoushka Awasthi — Portfolio
 
-## Getting Started
+Personal portfolio site built with Next.js 14, TypeScript, Tailwind CSS, and Framer Motion. Playful UI, scroll-linked sections, an interactive terminal, project showcase, and a Snake arcade.
 
-First, run the development server:
+## Live demo
+
+Deploy to [Vercel](https://vercel.com) or run locally (see below).
+
+## Tech stack
+
+- **Framework:** Next.js 14 (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS + CSS variables (theme system)
+- **Animation:** Framer Motion
+- **Contact:** EmailJS
+- **Icons:** Lucide React
+
+## Getting started
+
+### Prerequisites
+
+- Node.js 18+
+- npm
+
+### Install & run
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Build for production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm start
+```
 
-## Learn More
+### Lint
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run lint
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Environment variables
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Create a `.env.local` file in the project root for the contact form:
 
-## Deploy on Vercel
+```env
+NEXT_PUBLIC_EMAILJS_SERVICE_ID=your_service_id
+NEXT_PUBLIC_EMAILJS_TEMPLATE_ID=your_template_id
+NEXT_PUBLIC_EMAILJS_PUBLIC_KEY=your_public_key
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Your EmailJS template should use these variables:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `{{from_name}}`
+- `{{from_email}}`
+- `{{message}}`
+
+`.env.local` is gitignored — do not commit API keys.
+
+## Project structure
+
+```
+src/
+├── app/                 # Next.js app router (layout, page, globals)
+├── components/
+│   ├── layout/          # Navbar, Footer
+│   ├── sections/        # Hero, About, Projects, Experience, Contact, Arcade, …
+│   ├── ui/              # Terminal, modals, boot sequence, theme picker, …
+│   └── providers/       # Theme & command palette context
+├── data/                # Site content (edit these to customize)
+│   ├── config.ts        # Profile, bio, socials, availability
+│   ├── projects.ts      # Project cards & modal content
+│   ├── experience.ts    # Timeline entries
+│   ├── skills.ts        # Tech stack
+│   └── themes.ts        # Color themes
+├── hooks/               # Terminal logic, theme, typing effects
+└── lib/                 # Constants, sections metadata, utilities
+public/
+├── projects/            # Project cover images (SVG)
+└── resume.pdf           # Downloadable resume
+```
+
+## Customizing content
+
+| File | What to update |
+|------|----------------|
+| `src/data/config.ts` | Name, bio, email, social links, availability, fun facts |
+| `src/data/projects.ts` | Projects, tags, links, descriptions |
+| `src/data/experience.ts` | Education & work timeline |
+| `src/data/skills.ts` | Skills and proficiency |
+| `src/data/themes.ts` | Theme colors and labels |
+| `public/resume.pdf` | Your resume PDF |
+| `public/projects/*` | Project cover images |
+
+## Features
+
+### Sections
+
+- **Hero** — Intro with identity rotator and constellation background
+- **Approach** — Philosophy / how you work
+- **About** — Bio, skill facets, “currently into” card, fun-facts ticker
+- **Projects** — Filterable grid with `layoutId` modal morph animations
+- **Journey** — Vertical experience timeline
+- **Connect** — EmailJS contact form + social links
+- **Arcade** — Playable Snake game (wide board, high score saved locally)
+
+### Interactive terminal
+
+Open with **Ctrl+M** (mobile: floating `>_` button).
+
+Example commands:
+
+| Command | Description |
+|---------|-------------|
+| `help` | List commands + quick actions |
+| `neofetch` | System-style info card |
+| `projects` / `ls` | List projects |
+| `open <id>` | Open a project modal |
+| `cat <id>` | Project details |
+| `random` | Pick a random project |
+| `goto <section>` | Scroll to a section |
+| `status` / `contact` | Availability & contact info |
+| `copy email` | Copy email to clipboard |
+| `theme <name>` / `theme next` | Switch color theme |
+| `clear` / `exit` | Clear output / close terminal |
+
+Tab completion and clickable command chips are supported.
+
+### Other
+
+- **Command palette** — `Ctrl+K` / `⌘K`
+- **7 themes** — midnight, ghost, matrix, rose, ocean, catppuccin, nord
+- **Boot sequence** — First-visit intro (skippable, stored in `localStorage`)
+- **Scroll scenes** — Parallax-style section transitions
+- **Konami code** — Hidden easter egg
+- **Reduced motion** — Respects `prefers-reduced-motion`
+
+## Deploy
+
+1. Push the repo to GitHub.
+2. Import the project in [Vercel](https://vercel.com).
+3. Add the EmailJS environment variables in the Vercel project settings.
+4. Deploy — Next.js works with zero extra config.
+
+## License
+
+Private portfolio project. All rights reserved.
+
+## Author
+
+**Anoushka Awasthi**  
+[GitHub](https://github.com/anoushkawasthi) · [LinkedIn](https://www.linkedin.com/in/anoushka-awasthi-a87754247/) · [Email](mailto:awasthinush2580@gmail.com)
+
+Open for internships **Jan – Jun 2027**.

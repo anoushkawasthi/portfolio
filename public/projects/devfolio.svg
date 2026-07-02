@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0D0D0D"/>
+  <rect x="40" y="40" width="720" height="370" fill="#151515" stroke="#A855F7" stroke-width="2"/>
+  <text x="400" y="200" text-anchor="middle" fill="#A855F7" font-family="monospace" font-size="48">&lt;/&gt;</text>
+  <text x="400" y="260" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="24">Devfolio</text>
+  <text x="400" y="300" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="14">Terminal Portfolio</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0C1222"/>
+  <rect x="180" y="120" width="440" height="200" rx="8" fill="none" stroke="#22D3EE" stroke-width="2"/>
+  <text x="220" y="170" fill="#67E8F9" font-family="monospace" font-size="16">SELECT * FROM users</text>
+  <text x="220" y="210" fill="#A5F3FC" font-family="monospace" font-size="14" opacity="0.7">WHERE region = 'APAC'</text>
+  <text x="220" y="260" fill="#22D3EE" font-family="monospace" font-size="16">’ 1,247 rows</text>
+  <text x="400" y="400" text-anchor="middle" fill="#A5F3FC" font-family="monospace" font-size="28">GINA</text>
+</svg>

@@ -9,8 +9,18 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        primary: "var(--bg-primary)",
+        secondary: "var(--bg-secondary)",
+        tertiary: "var(--bg-tertiary)",
+        accent: "var(--text-accent)",
+        muted: "var(--text-secondary)",
+        border: "var(--border-color)",
+      },
+      fontFamily: {
+        mono: ["var(--font-jetbrains)", "monospace"],
+        sans: ["var(--font-inter)", "system-ui", "sans-serif"],
+        display: ["var(--font-fredoka)", "var(--font-space-grotesk)", "sans-serif"],
+        grotesk: ["var(--font-space-grotesk)", "sans-serif"],
       },
     },
   },

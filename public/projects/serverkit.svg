@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0a0e14"/>
+      <stop offset="100%" stop-color="#05080c"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="450" fill="url(#bg)"/>
+
+  <!-- terminal window -->
+  <rect x="48" y="36" width="704" height="378" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="48" y="36" width="704" height="36" rx="10" fill="#161b22"/>
+  <rect x="48" y="58" width="704" height="14" fill="#161b22"/>
+
+  <!-- traffic lights -->
+  <circle cx="76" cy="54" r="7" fill="#ff5f57"/>
+  <circle cx="98" cy="54" r="7" fill="#febc2e"/>
+  <circle cx="120" cy="54" r="7" fill="#28c840"/>
+
+  <text x="400" y="58" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">serverkit � repl</text>
+
+  <!-- REPL content -->
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">
+    <text x="72" y="98" fill="#3fb950">serverkit&gt;</text>
+    <text x="168" y="98" fill="#c9d1d9">from serverkit import Server</text>
+
+    <text x="72" y="126" fill="#3fb950">serverkit&gt;</text>
+    <text x="168" y="126" fill="#c9d1d9">host = Server.local()</text>
+
+    <text x="72" y="154" fill="#3fb950">serverkit&gt;</text>
+    <text x="168" y="154" fill="#c9d1d9">host.processes().filter(cpu &gt; 40).head(3)</text>
+
+    <!-- table header -->
+    <text x="88" y="188" fill="#58a6ff" font-size="12">PID</text>
+    <text x="150" y="188" fill="#58a6ff" font-size="12">NAME</text>
+    <text x="340" y="188" fill="#58a6ff" font-size="12">CPU%</text>
+    <text x="420" y="188" fill="#58a6ff" font-size="12">MEM%</text>
+    <line x1="72" y1="196" x2="728" y2="196" stroke="#21262d" stroke-width="1"/>
+
+    <text x="88" y="218" fill="#e6edf3" font-size="12">2841</text>
+    <text x="150" y="218" fill="#e6edf3" font-size="12">node</text>
+    <text x="340" y="218" fill="#f0883e" font-size="12">62.4</text>
+    <text x="420" y="218" fill="#a5d6ff" font-size="12">18.2</text>
+
+    <text x="88" y="242" fill="#e6edf3" font-size="12">1920</text>
+    <text x="150" y="242" fill="#e6edf3" font-size="12">postgres</text>
+    <text x="340" y="242" fill="#f0883e" font-size="12">48.1</text>
+    <text x="420" y="242" fill="#a5d6ff" font-size="12">12.7</text>
+
+    <text x="88" y="266" fill="#e6edf3" font-size="12">4102</text>
+    <text x="150" y="266" fill="#e6edf3" font-size="12">python3</text>
+    <text x="340" y="266" fill="#f0883e" font-size="12">41.0</text>
+    <text x="420" y="266" fill="#a5d6ff" font-size="12">9.4</text>
+
+    <text x="72" y="304" fill="#3fb950">serverkit&gt;</text>
+    <text x="168" y="304" fill="#c9d1d9">host.memory().percent()</text>
+
+    <text x="72" y="332" fill="#8b949e">? 67.3% used � 10.2 GB free</text>
+
+    <text x="72" y="372" fill="#3fb950">serverkit&gt;</text>
+    <text x="168" y="372" fill="#6e7681">_</text>
+  </g>
+
+  <!-- subtle scanline / vignette -->
+  <rect x="48" y="72" width="704" height="342" fill="#000" opacity="0.06" pointer-events="none"/>
+  <text x="400" y="430" text-anchor="middle" fill="#3fb950" font-family="ui-monospace, monospace" font-size="11" opacity="0.55" filter="url(#glow)">pip install "serverkit[rich]"</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <rect width="800" height="450" fill="#0A0F0A"/>
+  <text x="80" y="120" fill="#00FF41" font-family="monospace" font-size="16">$ weather --location SF</text>
+  <text x="80" y="160" fill="#39FF14" font-family="monospace" font-size="14">  72F Partly Cloudy</text>
+  <text x="400" y="380" text-anchor="middle" fill="#E2E8F0" font-family="monospace" font-size="24">Weather CLI</text>
+</svg>
